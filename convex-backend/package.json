@@ -1,0 +1,13 @@
+{
+  "name": "@derma/convex",
+  "version": "1.0.0",
+  "private": true,
+  "main": "convex/_generated/api.js",
+  "types": "convex/_generated/api.d.ts",
+  "scripts": {
+    "dev": "npx convex dev"
+  },
+  "dependencies": {
+    "convex": "^1.32.0"
+  }
+}

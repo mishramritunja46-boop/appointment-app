@@ -1,0 +1,22 @@
+# Dependencies
+node_modules
+**/node_modules
+
+# Next.js
+**/.next
+**/out
+
+# Env files — NEVER push these
+**/.env
+**/.env.local
+**/.env.production
+
+# Convex
+**/convex/_generated
+
+# Turbo
+.turbo
+
+# Misc
+.DS_Store
+*.log

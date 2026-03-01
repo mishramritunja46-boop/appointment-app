@@ -1,0 +1,19 @@
+{
+  "name": "derma-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "convex-backend",
+    "main-webisite",
+    "admin-panel"
+  ],
+  "devDependencies": {
+    "turbo": "^2.8.12"
+  },
+  "scripts": {
+    "build": "turbo run build",
+    "dev:website": "turbo run dev --filter=main-webisite",
+    "dev:admin": "turbo run dev --filter=admin-panel",
+    "dev:convex": "turbo run dev --filter=convex-backend"
+  }
+}

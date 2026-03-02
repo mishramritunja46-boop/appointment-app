@@ -15,5 +15,6 @@
     "dev:website": "turbo run dev --filter=main-webisite",
     "dev:admin": "turbo run dev --filter=admin-panel",
     "dev:convex": "turbo run dev --filter=convex-backend"
-  }
+  },
+  "packageManager": "npm@10.0.0"
 }
